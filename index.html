@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ice Cream Fundae</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+  </head>
+  <body class="bg-stone-100">
+    <header class="sticky top-0 bg-stone-800 text-stone-100 px-4 px-">
+      <nav class="flex flex-wrap justify-between items-center -gap-3">
+        <a href="#" class="text-xl font-bold text-teal-300">Ice Cream Fundae</a>
+        <ul class="flex gap-6 text-sm font-medium">
+          <li><a href="#menu" class="hover:text-teal-300">Menu</a></li>
+          <li><a href="#hours" class="hover:text-teal-300">Hour's</a></li>
+          <li><a href="#location" class="hover:text-teal-300">Location</a></li>
+          <li>
+            <a
+              href="#chatbot"
+              class="bg-teal-600 px-4 py-2 rounded-md hover:bg-teal-500"
+              >Ask us</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="bg-stone-800 text-stone-100 py-20 px-4">
+        <div class="text-center">
+          <p class="text-teal uppercase">
+            Best Frozen Desserts In Leesville LA
+          </p>
+          <h1 class="text-4xl md:text-3xl mb-4">
+            Order from one of our great frozen Desserts
+          </h1>
+          <a
+            href="#Menu"
+            class="bg-teal-600 px-3 py-2 rounded-md hover:bg-teal-500"
+            >See our Menu</a
+          >
+        </div>
+      </section>
+
+      <section id="menu" class="m-8">
+        <h2 class="text-3xl">Our Menu</h2>
+        <p class="text-stone-600 mt-2 mb-8"></p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <!-- card 1 -->
+          <article
+            class="bg-white rounded-xl shadow-md border border-stone-300 py-4"
+          >
+            <h3 class="px-3">Ice Cream cone - $2</h3>
+            <p></p>
+          </article>
+
+          <!-- card 2 -->
+
+          <article
+            class="bg-white rounded-xl shadow-md border border-stone-300 py-4"
+          >
+            <h3 class="px-3">Ice Cream Sandwich - $3</h3>
+            <p></p>
+          </article>
+
+          <!-- card 3 -->
+
+          <article
+            class="bg-white rounded-xl shadow-md border border-stone-300 py-4"
+          >
+            <h3 class="px-3">Ice Cream Sundae - $5</h3>
+            <p></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- hours and location -->
+      <section class="py-16 px-4">
+        <div class="mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+         <!-- hours -->
+            <article id="hours" class="bg-white p-8 rounded-xl shadow-lg">
+            <h2 class="text-2xl font-bold text-stone-900 mb-4">
+              Business Hours
+            </h2>
+            <p>Monday - Saturday</p>
+            <strong>11am - 9pm</strong>
+          </article>
+            <!-- location -->
+          <article id="location" class="bg-white p-8 rounded-xl shadow-lg">
+            <h2 class="text-2xl font-bold text-stone-900 mb-4">Location</h2>
+            <p class="font-medium">123 Main Street</p>
+            <p class="mb-4">Leesville, LA</p>
+          </article>
+        </div>
+      </section>
+        <!-- chatbot -->
+      <section id="chatbot" class="py-16 px-4">
+        <div
+          class="bg-white rounded-2xl shadow-lg border border border-stone-200"
+        >
+          <div class="bg-stone-900 text-stone-200 px-6 py-4 rounded-t-3xl">
+            <h2 class="text-lg font-bold text-teal-300">Ask our AI helper</h2>
+            <p class="text-sm text-stone-400">
+              Ask about our menu, hours or location
+            </p>
+          </div>
+          <div class="p-6">
+            <div id="messages"></div>
+            <div id="status"></div>
+
+            <div class="flex gap-3">
+              <input
+                type="text"
+                id="question"
+                placeholder="How much is a ice cream cone?"
+                class="flex-1 rounded-lg border border-stone-300 px-4 py-2.5 text-sm"
+              />
+
+              <button
+                id="ask-btn"
+                class="bg-teal-600 text-white rounded-lg hover:bg-teal-500 p-2"
+              >
+                Ask Us
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-stone-900 text-stone-400 text-center py-6 text-sm">
+      Ice Cream Fundae - 2026 - Level 2 Capstone
+    </footer>
+  </body>
+</html>
