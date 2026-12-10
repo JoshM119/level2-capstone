@@ -118,3 +118,24 @@ function showProducts(list) {
 }
 
 showProducts(products);
+
+// Challenge H -quick action buttons
+
+const hoursQuick = document.getElementById("hours-quick");
+const locationQuick = document.getElementById("location-quick");
+
+hoursQuick.addEventListener("click", function(){
+    questionBox.value = "What are your Hours";
+    askUs();
+});
+
+locationQuick.addEventListener("click", function(){
+    questionBox.value = "Where are you location";
+    askUs();
+});
+
+questionBox.addEventListener("keydown", function (event) {
+    if (event.key === "enter") {
+        askUs();
+    }
+})
