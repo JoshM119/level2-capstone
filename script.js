@@ -68,3 +68,53 @@ async function askUs() {
 }
 
 askBtn.addEventListener("click", askUs);
+
+
+
+// Challenge A - Products made in JavaScript
+const products = [
+    {
+        name: "Ice Cream Cone",
+        // image: "",
+        price: "$2"
+    },
+    {
+        name: "Ice Cream Sandwich",
+        // image: "",
+        price: "$3"
+    },
+    {
+        name: "Ice Cream Sundae",
+        // image: "",
+        price: "$5"
+    },
+    {
+        name: "Ice Cream Cake",
+        // image: "",
+        price: "$7.50"
+    },
+];
+
+const productGrid = document.getElementById("product-grid");
+
+function showProducts(list) {
+
+    list.forEach(function (product) {
+        const card = document.createElement("article");
+        card.className = "bg-white rounded-xl shadow-md border border-stone-300 py-4";
+    
+        const title = document.createElement("h3");
+        title.textContent = product.name;
+        title.className = "px-3";
+
+        const price = document.createElement("p");
+        price.textContent = product.price;
+        price.className = "px-3";
+
+        card.appendChild(title);
+        card.appendChild(price);
+        productGrid.appendChild(card);
+    });
+}
+
+showProducts(products);
