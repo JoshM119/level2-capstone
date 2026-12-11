@@ -101,15 +101,15 @@ function showProducts(list) {
 
     list.forEach(function (product) {
         const card = document.createElement("article");
-        card.className = "bg-white rounded-xl shadow-md border border-stone-300 py-4";
+        card.className = "bg-white rounded-xl shadow-md border border-emerald-500 py-4";
     
         const title = document.createElement("h3");
         title.textContent = product.name;
-        title.className = "px-3";
+        title.className = "px-3 font-bold";
 
         const price = document.createElement("p");
         price.textContent = product.price;
-        price.className = "px-3";
+        price.className = "px-3 text-emerald-700";
 
         card.appendChild(title);
         card.appendChild(price);
